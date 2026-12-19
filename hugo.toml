@@ -1,0 +1,76 @@
+# Hugo site config. Edit the CHANGE-ME values first.
+baseURL = "https://CHANGE-ME.azurestaticapps.net/"   # CI overrides this with the repo variable SITE_URL
+title = "Cloud Journey"                              # CHANGE-ME: your blog name
+theme = "PaperMod"
+locale = "en"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+enableEmoji = true
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]   # JSON powers the built-in search
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[params]
+  author = "Your Name"             # CHANGE-ME
+  description = "My Azure learning journey, notes and projects."
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  ShowShareButtons = false
+  ShowWordCount = false
+
+  [params.homeInfoParams]
+    Title = "Hi, welcome 👋"
+    Content = "I'm a student developer with an infosec and cloud background, learning Azure (AZ-104) in public. This blog is my Azure Student Ambassador log, my learning notes and my project portfolio."
+
+  # Add your links here, for example:
+  # [[params.socialIcons]]
+  #   name = "github"
+  #   url = "https://github.com/YOUR-USERNAME"
+
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    location = 0
+    distance = 1000
+    threshold = 0.4
+    minMatchCharLength = 0
+    keys = ["title", "permalink", "summary", "content"]
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+  [markup.goldmark.renderer]
+    unsafe = false
+
+[[menus.main]]
+  name = "Azure Journey"
+  url = "/azure-journey/"
+  weight = 10
+[[menus.main]]
+  name = "Learning Log"
+  url = "/learning-log/"
+  weight = 20
+[[menus.main]]
+  name = "Projects"
+  url = "/projects/"
+  weight = 30
+[[menus.main]]
+  name = "About"
+  url = "/about/"
+  weight = 40
+[[menus.main]]
+  name = "Search"
+  url = "/search/"
+  weight = 50
