@@ -1,0 +1,9 @@
+public/
+resources/
+.hugo_build.lock
+.DS_Store
+Thumbs.db
+
+# Private AI notes (keep local, not public)
+ai-context/
+CLAUDE.md
